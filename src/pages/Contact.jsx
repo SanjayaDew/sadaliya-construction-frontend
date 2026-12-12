@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import contactImage from '../assets/Images/Contact-image.png';
+import contactImage from '../assets/Images/Contact-Image.png';
 
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
