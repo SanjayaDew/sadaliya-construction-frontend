@@ -125,7 +125,7 @@ function Home() {
           <img
             src={engineerImage}
             alt="Construction engineer holding project documents"
-            className="absolute right-0 bottom-0 z-10 hidden h-[82%] w-auto scale-130 object-contain object-bottom lg:block"
+            className="absolute right-0 bottom-0 z-10 hidden h-[82%] w-auto scale-130 object-contain object-bottom lg:block min-[1440px]:pr-[60px]"
           />
           {/* Hero Content */}
           <div className="relative z-20 mx-auto w-full max-w-[1240px] px-5 pt-40 pb-16 sm:px-8 sm:pt-44 lg:px-8 lg:pt-40 lg:pb-24">
